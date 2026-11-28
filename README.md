@@ -37,25 +37,19 @@ Axios · React Context (theme) · react-icons
   add, increase and decrease (never below 1), remove, clear, line totals and a total.
   The header counter and the `/cart` page read the same store. Until the page is
   hydrated, the cart is shown empty so it matches the server HTML.
+  - **SEO:** translated title and description per language, `metadataBase`, Open Graph
+  and Twitter tags, `canonical` and `hreflang` links for `/fa` and `/en`, `robots.ts`,
+  `sitemap.ts` and a title template. The cart page is set to `noindex`.
+  - **Language switch button** in the header (and in the mobile menu). It keeps the
+  current page and filters when changing the language.
+- **Footer** with brand, shopping guide, useful links, social icons and a newsletter form.
+- **Newsletter form** built with Formik and Yup. Error messages follow the page
+  language. FakeStoreAPI has no newsletter endpoint, so the submit request is simulated
+  (`src/requests/newsletterRequests.ts`) and nothing is stored.
 
-## What is not finished
-
-| Item                                                                 | Status                                                                                             |
-| -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Shopping cart (state, quantity, remove, totals, saved after refresh) | Not started. The cart icon shows a fixed `0` and the "Add to cart" button only logs to the console |                                              |                                       |
-| Footer content                                                       | Only placeholder text (`logo`, `col1`, ...). Real links, shop info and social icons are missing    |
-| Newsletter form (Formik + Yup)                                       | Not built. Formik and Yup are not used in this project                                             |
-| Language switch button in the header                                 | Not built. The language can only be changed by editing the URL (`/fa` or `/en`)                    |
-| `robots.ts` and `sitemap.ts`                                         | Not built                                                                                          |
-| `metadataBase` and Open Graph tags                                   | Not added                                                                                          |
 
 ## Known issues
 
-- **Responsive layout still has problems.** The category and sort filter boxes are not
-  sized well on small screens, and some product cards do not have the same size on some
-  widths. I know the cause is in the filter and card styles, and I did not have time to
-  fix it.
-- **The footer** is only a placeholder.
 - **Menu highlight:** "Home" is always shown as active. The links to Categories and
   Products only scroll the page and do not change the highlighted item.
 
@@ -189,6 +183,8 @@ shown as they are. Category names, prices and numbers are localized.
   scroll to sections of the home page (`/#categories`, `/#products`).
 - Axios does not use the cache of Next's `fetch`. This is fine here, because the page is
   already rendered on every request.
+  - Footer guid links, "About us" and "Contact us" are text only (the brief allows
+  display-only links). Social icons link to the main pages of each network.
 
 ## Use of AI assistance and what I learned
 
@@ -199,9 +195,7 @@ review. I want to be clear about it:
   I learned them while building this project, and I can explain how they are used here.
 - I also needed help with the **SSR setup for styled-components** (the registry file),
   which follows the official documentation.
-- I am **still learning Zustand and Formik**. I did not complete the parts that need
-  them, instead of adding code I do not understand. This is why the cart and the
-  newsletter form are missing.
+- I am **still learning Zustand and Formik**. I work with zustand for first time and I undrstand the store , presist and hydration issue.
 - Design decisions (cookie for the theme, URL for the filters, which parts are client
   components) were discussed and chosen with reasons that I can explain.
 
@@ -213,12 +207,12 @@ day2: 8 houurs
 ## Screenshots
 
 
-| Desktop (FA, light) | Desktop (EN, dark) |
-|---|---|
-| ![Home desktop FA](docs//home-desktop-fa-light.png) | ![Home desktop EN](docs/home-desktop-fa-dark.png) | ![Home desktop EN](docs/home-desktop-en-light.png)|
+| Desktop (FA, light)                                 | Desktop (EN, dark)                                |
+| --------------------------------------------------- | ------------------------------------------------- |
+| ![Home desktop FA](docs//home-desktop-fa-light.png) | ![Home desktop EN](docs/home-desktop-en-dark.png) | ![Shopping cart FA](docs/shopping-cart-fa-light.png) |
 
-| Mobile | Mobile menu |
-|---|---|
+| Mobile                                         | Mobile menu                          |
+| ---------------------------------------------- | ------------------------------------ |
 | ![Home mobile](docs//home-mobile-fa-light.png) | ![Mobile menu](docs/mobile-menu.png) |
 
 
