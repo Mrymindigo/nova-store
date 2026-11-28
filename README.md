@@ -37,10 +37,10 @@ Axios · React Context (theme) · react-icons
   add, increase and decrease (never below 1), remove, clear, line totals and a total.
   The header counter and the `/cart` page read the same store. Until the page is
   hydrated, the cart is shown empty so it matches the server HTML.
-  - **SEO:** translated title and description per language, `metadataBase`, Open Graph
+- **SEO:** translated title and description per language, `metadataBase`, Open Graph
   and Twitter tags, `canonical` and `hreflang` links for `/fa` and `/en`, `robots.ts`,
   `sitemap.ts` and a title template. The cart page is set to `noindex`.
-  - **Language switch button** in the header (and in the mobile menu). It keeps the
+- **Language switch button** in the header (and in the mobile menu). It keeps the
   current page and filters when changing the language.
 - **Footer** with brand, shopping guide, useful links, social icons and a newsletter form.
 - **Newsletter form** built with Formik and Yup. Error messages follow the page
