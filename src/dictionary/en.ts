@@ -58,6 +58,21 @@ export const en = {
             page: 'Page {page, number}',
         },
     },
+    cart: {
+        title: 'Shopping cart',
+        loading: 'Loading your cart',
+        empty: 'Your cart is empty',
+        emptyHint: 'Browse our products and add something you like.',
+        continueShopping: 'Continue shopping',
+        unitPrice: 'Unit price: {price}',
+        increase: 'Increase quantity of {title}',
+        decrease: 'Decrease quantity of {title}',
+        remove: 'Remove {title} from cart',
+        summary: 'Order summary',
+        itemsCount: 'Items',
+        total: 'Total',
+        clear: 'Clear cart',
+    },
 };
 
 export type Dictionary = typeof en;

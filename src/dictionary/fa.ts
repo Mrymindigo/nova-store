@@ -59,4 +59,20 @@ export const fa: Dictionary = {
             page: 'صفحه {page, number}',
         },
     },
+
+    cart: {
+        title: 'سبد خرید',
+        loading: 'در حال بارگذاری سبد خرید',
+        empty: 'سبد خرید شما خالی است',
+        emptyHint: 'محصولات را ببینید و چیزی که دوست دارید به سبد اضافه کنید.',
+        continueShopping: 'ادامه خرید',
+        unitPrice: 'قیمت واحد: {price}',
+        increase: 'افزایش تعداد {title}',
+        decrease: 'کاهش تعداد {title}',
+        remove: 'حذف {title} از سبد',
+        summary: 'خلاصه سفارش',
+        itemsCount: 'تعداد کالا',
+        total: 'مبلغ کل',
+        clear: 'خالی کردن سبد',
+    },
 };
