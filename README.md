@@ -38,9 +38,7 @@ Axios · React Context (theme) · react-icons
 
 | Item                                                                 | Status                                                                                             |
 | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Shopping cart (state, quantity, remove, totals, saved after refresh) | Not started. The cart icon shows a fixed `0` and the "Add to cart" button only logs to the console |
-| Cart page (`/cart`)                                                  | Not built. The link exists but the page returns 404                                                |
-| Zustand                                                              | **Not used.** I ran out of time. It was planned for the cart                                       |
+| Shopping cart (state, quantity, remove, totals, saved after refresh) | Not started. The cart icon shows a fixed `0` and the "Add to cart" button only logs to the console |                                              |                                       |
 | Footer content                                                       | Only placeholder text (`logo`, `col1`, ...). Real links, shop info and social icons are missing    |
 | Newsletter form (Formik + Yup)                                       | Not built. Formik and Yup are not used in this project                                             |
 | Language switch button in the header                                 | Not built. The language can only be changed by editing the URL (`/fa` or `/en`)                    |
