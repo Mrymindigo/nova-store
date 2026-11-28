@@ -3,6 +3,7 @@ export const en = {
         title: 'NOVA Store',
         description:
             'Discover and explore a wide range of products at NOVA Store. Enjoy a modern shopping experience with easy product browsing and cart management.',
+        siteName: 'NOVA Store',
     },
     header: {
         theme: { toDark: 'Switch to dark mode', toLight: 'Switch to light mode' },

@@ -13,6 +13,8 @@ import { routing } from '../../utils/routing';
 import { THEME_COOKIE } from '../../utils/constants/theme';
 import Header from '../../components/header';
 import Footer from '@/components/footer';
+import { env } from '../../utils/env';
+import { getOpenGraphLocale } from '../../utils/seo';
 
 const vazirmatn = Vazirmatn({
     variable: '--font-vazirmatn',
@@ -32,8 +34,24 @@ export async function generateMetadata({
     const t = await getTranslations({ locale, namespace: 'metadata' });
 
     return {
-        title: t('title'),
+        metadataBase: new URL(env.siteUrl),
+        title: {
+            default: t('title'),
+            template: `%s | ${t('siteName')}`,
+        },
         description: t('description'),
+        openGraph: {
+            type: 'website',
+            siteName: t('siteName'),
+            title: t('title'),
+            description: t('description'),
+            locale: getOpenGraphLocale(locale),
+        },
+        twitter: {
+            card: 'summary_large_image',
+            title: t('title'),
+            description: t('description'),
+        },
     };
 }
 
