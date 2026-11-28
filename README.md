@@ -33,6 +33,10 @@ Axios · React Context (theme) · react-icons
     "no results" state
 - **Product card** with image, category, title, rating, price and an "Add to cart" button.
 - **Page title and description** are translated for each language (`generateMetadata`).
+- **Shopping cart** built with Zustand and saved in localStorage (`persist`):
+  add, increase and decrease (never below 1), remove, clear, line totals and a total.
+  The header counter and the `/cart` page read the same store. Until the page is
+  hydrated, the cart is shown empty so it matches the server HTML.
 
 ## What is not finished
 
@@ -126,6 +130,13 @@ Differences from the suggested structure in the brief:
   They will be added with the cart and the newsletter form.
 
 ## How the main ideas work
+
+### Cart
+
+The cart uses Zustand (`src/storage/cartStore.ts`). It stores only the data it needs
+for each item (id, title, price, image, quantity). Totals are plain functions in
+`src/utils/cart.ts`. Because the server cannot read localStorage, a small
+`useHydrated` hook avoids a hydration mismatch.
 
 ### Getting data (server side)
 
