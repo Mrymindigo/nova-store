@@ -4,6 +4,7 @@ import MobileMenu from './mobileMenu';
 import Navbar from './navbar';
 import SearchBox from './searchBox';
 import ThemeToggle from './themeToggle';
+import LanguageSwitch from './langSwitch';
 import { HiMiniShoppingBag } from "react-icons/hi2";
 import { HeaderBar, Row, Start, Actions, DesktopOnly, Logo, LogoIcon, LogoText } from './style';
 
@@ -27,6 +28,7 @@ export default function Header() {
           <Actions>
             <DesktopOnly>
               <SearchBox />
+              <LanguageSwitch />
             </DesktopOnly>
             <ThemeToggle />
             <ShoppingCart />

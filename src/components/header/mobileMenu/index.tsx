@@ -5,6 +5,7 @@ import { useTranslations } from 'next-intl';
 import { LuMenu, LuX } from 'react-icons/lu';
 import SearchBox from '../searchBox';
 import { navItems } from '../../../utils/constants/navItems';
+import LanguageSwitch from '../langSwitch';
 import { MenuButton, Overlay, Panel, PanelHeader, PanelLogo, CloseButton, MenuList, MenuLink, } from './style';
 
 const PANEL_ID = 'mobile-menu';
@@ -49,6 +50,7 @@ export default function MobileMenu() {
                 </PanelHeader>
 
                 <SearchBox onSearch={closeMenu} />
+                <LanguageSwitch />
 
                 <nav aria-label={t('nav.label')}>
                     <MenuList>

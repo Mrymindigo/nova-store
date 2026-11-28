@@ -1,4 +1,3 @@
-import CategorySwiper from "@/components/categories";
 import HeroBanner from "@/components/hero";
 import CategorySection from '../../components/categories';
 import ProductsSection from '../../components/products/productsSection';

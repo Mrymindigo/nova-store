@@ -15,6 +15,7 @@ export const en = {
         },
         menu: { title: 'Menu', open: 'Open menu', close: 'Close menu' },
         cart: { label: 'Shopping cart, {count} items' },
+        language: { label: 'Switch language to Persian', short: 'FA' },
     },
 
     hero: {
@@ -72,6 +73,46 @@ export const en = {
         itemsCount: 'Items',
         total: 'Total',
         clear: 'Clear cart',
+        namespace: 'cart',
+    },
+    validation: {
+        required: 'This field is required',
+        invalidEmail: 'Enter a valid email address',
+    },
+    footer: {
+        tagline: 'A shop for everyone',
+        guide: {
+            title: 'Shopping guide',
+            shipping: 'Shipping methods',
+            returns: 'Returns',
+            payment: 'Secure payment',
+            faq: 'FAQ',
+        },
+        links: {
+            title: 'Useful links',
+            home: 'Home',
+            products: 'Products',
+            about: 'About us',
+            contact: 'Contact us',
+        },
+        social: {
+            label: 'Social media',
+            telegram: 'Telegram',
+            instagram: 'Instagram',
+            linkedin: 'LinkedIn',
+            twitter: 'X (Twitter)',
+        },
+        newsletter: {
+            title: 'Stay in touch!',
+            description: 'Subscribe to get our latest offers.',
+            label: 'Email address',
+            placeholder: 'Your email address...',
+            submit: 'Subscribe',
+            submitting: 'Subscribing...',
+            success: 'Thank you! You are subscribed.',
+            error: 'Something went wrong. Please try again.',
+        },
+        copyright: '© {year} NOVA. All rights reserved.',
     },
 };
 

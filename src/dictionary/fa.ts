@@ -17,6 +17,7 @@ export const fa: Dictionary = {
         },
         menu: { title: 'منو', open: 'باز کردن منو', close: 'بستن منو' },
         cart: { label: 'سبد خرید، {count} کالا' },
+        language: { label: 'تغییر زبان به انگلیسی', short: 'EN' },
     },
     hero: {
         title: "انتخاب هوشمندانه، خرید آسان",
@@ -74,5 +75,45 @@ export const fa: Dictionary = {
         itemsCount: 'تعداد کالا',
         total: 'مبلغ کل',
         clear: 'خالی کردن سبد',
+        namespace: 'cart',
+    },
+    validation: {
+        required: 'این فیلد الزامی است',
+        invalidEmail: 'ایمیل معتبر وارد کنید',
+    },
+    footer: {
+        tagline: 'فروشگاهی برای همه',
+        guide: {
+            title: 'راهنمای خرید',
+            shipping: 'روش‌های ارسال',
+            returns: 'بازگشت کالا',
+            payment: 'پرداخت امن',
+            faq: 'سوالات متداول',
+        },
+        links: {
+            title: 'لینک‌های مفید',
+            home: 'خانه',
+            products: 'محصولات',
+            about: 'درباره ما',
+            contact: 'تماس با ما',
+        },
+        social: {
+            label: 'شبکه‌های اجتماعی',
+            telegram: 'تلگرام',
+            instagram: 'اینستاگرام',
+            linkedin: 'لینکدین',
+            twitter: 'ایکس (توییتر)',
+        },
+        newsletter: {
+            title: 'با ما در ارتباط باشید!',
+            description: 'برای دریافت جدیدترین پیشنهادها در خبرنامه عضو شوید.',
+            label: 'آدرس ایمیل',
+            placeholder: 'آدرس ایمیل شما...',
+            submit: 'عضویت',
+            submitting: 'در حال ثبت...',
+            success: 'سپاس! عضویت شما ثبت شد.',
+            error: 'مشکلی پیش آمد. دوباره تلاش کنید.',
+        },
+        copyright: '© {year} نوا. تمامی حقوق محفوظ است.',
     },
 };

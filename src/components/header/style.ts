@@ -32,7 +32,10 @@ export const DesktopOnly = styled.div`
   display: none;
 
   @media (min-width: 768px) {
-    display: block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
   }
 `;
 
