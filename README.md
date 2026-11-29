@@ -48,6 +48,32 @@ Axios · React Context (theme) · react-icons
   (`src/requests/newsletterRequests.ts`) and nothing is stored.
 
 
+## Responsive design
+
+The store is built mobile first. The base styles are written for small screens, and
+`@media (min-width: ...)` adds the larger layouts. I checked it with the browser
+device mode at 360px, 768px, 1024px and 1440px, and there is no horizontal scroll
+at these widths.
+
+| Screen                          | What changes                                                                                                                                                                                                                            |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Mobile** (about 360 to 767px) | Header shows the menu button, logo, theme button and cart. Links, search and the language button are inside the slide-in menu. Products are in 2 columns. The hero button is full width. The filters and the footer columns are stacked |
+| **Tablet** (768 to 1023px)      | The links and search are shown in the header. Products are in 3 columns. Footer has 2 columns                                                                                                                                           |
+| **Desktop** (1024px and up)     | Full header. The footer has 4 columns. The cart summary stays next to the list                                                                                                                                                          |
+
+Details:
+
+- Page content uses one `Container` (maximum width 1200px, centered), so all sections
+  line up.
+- The product grid uses `minmax(0, 1fr)`, so long titles do not push the layout wider.
+- Product cards keep the same size, with the button always at the bottom.
+- The mobile menu opens from the right in Persian and from the left in English, and
+  closes with the close button, a click outside, the `Esc` key, or by choosing a link.
+- Spacing and direction use logical properties (`margin-inline`, `padding-inline`,
+  `inset-inline-start`), so the layout flips correctly between RTL and LTR.
+- Hero height and font sizes use `clamp()`, so they scale smoothly with the screen width.
+
+
 ## Known issues
 
 - **Menu highlight:** "Home" is always shown as active. The links to Categories and
